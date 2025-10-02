@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>HOME FINDER: Find Your Next Place</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+          integrity="sha256-yMIVeRjJ/tC7ncxWyWtS3Hr3CwXKAijkZ+r5F3d1Gtc=" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1 id="brand" title="Click me to change the background!">HOME FINDER: Find Your Next Place</h1>
+        <div class="actions">
+            <input id="searchBox" type="search" placeholder="Search" />
+            <button id="searchBtn">Search</button>
+            <button id="luckyBtn"> I'M FEELING LUCKY</button>
+            <button id="timeBtn">🕒 Time</button>
+        </div>
+    </header>
+
+    <main class="layout">
+        <aside id="facetPanel" class="facets">
+            <h2 class="facet-title">Explore (click these for quick navigation)</h2>
+            <ul class="facet-list">
+                <li>Pool</li>
+                <li>Garden</li>
+                <li>Fireplace</li>
+                <li>Waterfront</li>
+            </ul>
+        </aside>
+        <section id="results" class="results"></section>
+    </main>
+
+
+    <div id="time" style="display:none;"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"
+            integrity="sha256-lSjKY0/srUM9BE3dPm+c4fBo1dky2v27Gdjm2uoZaL0=" crossorigin="anonymous"></script>
+    <script src="/config.js"></script>
+    <script src="/app.js"></script>
+</body>
+</html>

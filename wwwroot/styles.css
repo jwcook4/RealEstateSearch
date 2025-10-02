@@ -1,0 +1,107 @@
+﻿:root {
+    --bg1: url('https://images.unsplash.com/photo-1505692794403-34d4982d99ef?q=80&w=1600&auto=format&fit=crop');
+}
+
+html, body {
+    margin: 0;
+    font-family: system-ui,Segoe UI,Roboto,Arial,sans-serif;
+    background: #0b0f14;
+    color: #eef1f6;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #111827;
+    border-bottom: 1px solid #1f2937;
+    position: sticky;
+    top: 0;
+}
+
+#brand {
+    margin: 0;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    gap: .5rem;
+    margin-left: auto;
+}
+
+    .actions input, .actions button {
+        padding: .6rem .9rem;
+        border: 1px solid #374151;
+        border-radius: .5rem;
+        background: #0b1220;
+        color: #fff
+    }
+
+        .actions button:hover {
+            background: #1f2937
+        }
+
+.layout {
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    min-height: calc(100vh - 70px);
+}
+
+#facetPanel {
+    background-image: url('https://images.unsplash.com/photo-1505692794403-34d4982d99ef?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    min-height: 280px;
+    padding: 18px 20px;
+    color: #e5ecff;
+    box-shadow: 0 8px 30px rgba(0,0,0,.25);
+    margin: 16px 20px 24px 0;
+}
+
+.facet-title {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.facet-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.facet-list li {
+background: rgba(3,8,22,.55);
+border: 1px solid rgba(99,102,241,.35);
+border-radius: 12px;
+padding: 10px 12px;
+font-weight: 500;
+backdrop-filter: blur(2px);
+}
+
+.facet-list li:hover {
+border-color: rgba(255,255,255,.5);
+}
+
+.results {
+    padding: 1rem;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill,minmax(320px,1fr));
+}
+
+.card {
+    background: #0c1322;
+    border: 1px solid #1f2937;
+    border-radius: .75rem;
+    padding: 1rem;
+}
